@@ -17,17 +17,7 @@ Landing page pentru campania **JustRelax** — inițiativă duală de brand și 
 
 ## Deployment
 
-### Opțiunea 1 — GitHub Pages (recomandat, gratuit)
-1. Push pe branch `main`
-2. Settings → Pages → Source: `main` / `/ (root)`
-3. Adaugă domeniu custom: `justrelax.md`
-4. Activează HTTPS
-
-### Opțiunea 2 — Cloudflare Pages
-1. Conectează repo GitHub
-2. Build command: *(gol)*
-3. Output directory: `/`
-4. Adaugă domeniu custom în Cloudflare DNS
+#
 
 ## Configurare DNS pentru justrelax.md
 
